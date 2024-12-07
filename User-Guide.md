@@ -22,4 +22,4 @@ After logging in, the front page will update to show you your options of: The Da
 
 ![image](https://github.com/user-attachments/assets/c0b2a928-2ba4-4ed8-9bae-4f21e6ccfedc)
 
-Clicking 
+Clicking on Daily Challenge will take you to [the Daily Challenge](https://github.com/jaden-yejun-lee/MuseGuesser/wiki/User-Guide:-Daily-Challenge)
