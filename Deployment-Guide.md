@@ -19,7 +19,7 @@ Before starting the application, we must initialize `.env` files to provide cruc
 In the `./backend/` , create a `.env` file, and add these variables to it:
 
 ```
-MONGODB_URI= <INSERT MONGO ATLAS CLUSTER>
+MONGODB_URI= <INSERT MONGO ATLAS DATABASE URL>
 REACT_APP_SPOTIFY_CLIENT_ID= <INSERT SPOTIFY DEV CLIENT ID> // NOW DEPRECATED
 REACT_APP_SPOTIFY_CLIENT_SECRET= <INSERT SPOTIFY DEV CLIENT ID> // NOW DEPRECATED
 ```
