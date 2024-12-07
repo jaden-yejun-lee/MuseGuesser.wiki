@@ -20,4 +20,4 @@ Clicking `Join Room`, you will be prompted to enter a room code:
 
 You will be prompted with the same questions as whoever created the room, the game will play out the same as if you clicked `Create Room`.
 
-
+You can then return back to the [front page](https://github.com/jaden-yejun-lee/MuseGuesser/wiki/User-Guide) by clicking `Exit`.
