@@ -31,3 +31,5 @@ REACT_APP_SERVER= <INSERT DOMAIN WHERE SERVER IS HOSTED>
 
 In both terminals, now:
 - run `npm start`
+
+Your frontend will now most likely be displayed at `http://localhost:3000/`.
